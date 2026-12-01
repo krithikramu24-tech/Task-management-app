@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow — Task Management Application</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Toast Notification Stack -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+  <!-- =========================
+       AUTHENTICATION VIEW
+       ========================= -->
+  <section id="auth-view" class="auth-view">
+    <div class="auth-shell">
+      <div class="auth-brand-panel">
+        <div class="brand-logo">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+              <path d="M8 12l3 3 5-6"></path>
+            </svg>
+          </span>
+          <span class="brand-name">TaskFlow</span>
+        </div>
+        <h1>Organize work, align teams, and ship on time.</h1>
+        <p class="auth-subtitle">
+          A pure HTML, CSS &amp; JavaScript task management workspace with role-based access control, full CRUD workflows, and live cross-tab synchronization.
+        </p>
+        <ul class="auth-feature-list">
+          <li>
+            <span class="feature-dot"></span>
+            <div>
+              <strong>Role-Based Authorization</strong>
+              <span>Admin, Member, and Viewer permissions enforced across every action.</span>
+            </div>
+          </li>
+          <li>
+            <span class="feature-dot"></span>
+            <div>
+              <strong>Kanban &amp; List CRUD</strong>
+              <span>Create, edit, drag-and-drop, filter, search, and track subtasks.</span>
+            </div>
+          </li>
+          <li>
+            <span class="feature-dot"></span>
+            <div>
+              <strong>Real-Time Sync</strong>
+              <span>Instant multi-tab updates via BroadcastChannel &amp; live team stream.</span>
+            </div>
+          </li>
+        </ul>
+        <div class="demo-accounts-box">
+          <div class="demo-accounts-header">
+            <span>Quick Demo Sign-In</span>
+            <span class="badge badge-info">1-Click</span>
+          </div>
+          <div class="demo-buttons-grid">
+            <button type="button" class="btn-demo" data-demo-email="alex@taskflow.dev">
